@@ -37,13 +37,13 @@ The launcher deliberately reads these local sources each time it opens:
 | Launch implementation | `/usr/bin/omarchy-agent` |
 
 The current installed CLI list is therefore not hard-coded. It changes as the
-user installs or removes agents. At the time of writing, the local entries that
-pass the installed-command check include Antigravity (`agy`), Codex (`codex`),
-Freebuff (`freebuff`), GitHub Copilot (`copilot`), Kimi (`kimi`), OpenCode
-(`opencode`), Pi (`pi`), and Qwen Code (`qwen`). Muse Code is present in
-Omarchy's default desktop metadata, but its `muse` command is currently missing
-on this machine, so the launcher correctly leaves it out until installation
-finishes.
+user installs or removes agents. The initial check found Antigravity (`agy`),
+Codex (`codex`), Freebuff (`freebuff`), GitHub Copilot (`copilot`), Kimi
+(`kimi`), OpenCode (`opencode`), Pi (`pi`), and Qwen Code (`qwen`). Muse Code
+was present in Omarchy's default desktop metadata, but its `muse` command was
+missing. Invoking the normal Omarchy Muse launcher from `/home/ydoucare/Work`
+completed the `muse-code` package install; Muse Code now appears dynamically in
+the list and is running from that folder.
 
 ## Launch map
 
