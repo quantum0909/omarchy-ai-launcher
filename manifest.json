@@ -4,6 +4,7 @@
   "name": "AI Launcher",
   "version": "0.1.0",
   "author": "ydoucare",
+  "license": "MIT",
   "description": "Choose a project folder, then launch an installed AI desktop app or CLI agent.",
   "kinds": ["bar-widget"],
   "entryPoints": {

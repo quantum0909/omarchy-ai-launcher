@@ -29,6 +29,15 @@ plugin does not depend on a hard-coded home directory. The existing
 `Super+Ctrl+Shift+A` shortcut is also kept working through the same launcher
 logic at `~/.local/bin/omarchy-ai-launcher`.
 
+## Removal
+
+To remove the installed plugin:
+
+```bash
+omarchy plugin disable ydoucare.ai-launcher
+omarchy plugin remove ydoucare.ai-launcher
+```
+
 ## Commands used
 
 For a CLI selection named `<agent>` the launcher changes to the selected folder
@@ -50,22 +59,22 @@ may have different flags.
 ## Publish/upload
 
 Omarchy third-party plugins are distributed as public Git repositories with
-`manifest.json` at the repository root. Create a public repository, push this
-folder, then install it by URL:
+`manifest.json` at the repository root. From this repository, publish it once:
 
 ```bash
-git init
+cd /home/ydoucare/Work/omarchy-ai-launcher
 git add .
-git commit -m "Create Omarchy AI Launcher plugin"
+git commit -m "Prepare AI Launcher for publication"
 gh repo create omarchy-ai-launcher --public --source=. --remote=origin --push
-
-omarchy plugin add https://github.com/<github-user>/omarchy-ai-launcher.git --enable
-omarchy bar put ydoucare.ai-launcher --section right
 ```
 
-The `gh repo create` command is intentionally documented but not run here: no
-GitHub account or destination repository was specified. After publishing, the
-plugin can also be submitted to the Omarchy plugin index if desired.
+After publishing, install it from any Omarchy machine with:
+
+```bash
+omarchy plugin add https://github.com/quantum0909/omarchy-ai-launcher.git --enable
+```
+
+Future source updates only require `git add`, `git commit`, and `git push`.
 
 ## Research and safety
 
