@@ -16,9 +16,9 @@ entries and are shown only when their command is installed.
 This repo is already structured as an Omarchy plugin. To install the local copy:
 
 ```bash
-omarchy plugin validate /home/ydoucare/Work/omarchy-ai-launcher
+omarchy plugin validate /home/ydoucare/Projects/omarchy-plugins/omarchy-plugin-ai-launcher
 mkdir -p ~/.config/omarchy/plugins/ydoucare.ai-launcher
-cp -a /home/ydoucare/Work/omarchy-ai-launcher/. ~/.config/omarchy/plugins/ydoucare.ai-launcher/
+cp -a /home/ydoucare/Projects/omarchy-plugins/omarchy-plugin-ai-launcher/. ~/.config/omarchy/plugins/ydoucare.ai-launcher/
 omarchy plugin validate ~/.config/omarchy/plugins/ydoucare.ai-launcher
 omarchy bar put ydoucare.ai-launcher --section right
 omarchy-shell shell reloadPlugins
@@ -62,7 +62,7 @@ Omarchy third-party plugins are distributed as public Git repositories with
 `manifest.json` at the repository root. From this repository, publish it once:
 
 ```bash
-cd /home/ydoucare/Work/omarchy-ai-launcher
+cd /home/ydoucare/Projects/omarchy-plugins/omarchy-plugin-ai-launcher
 git add .
 git commit -m "Prepare AI Launcher for publication"
 gh repo create omarchy-ai-launcher --public --source=. --remote=origin --push
